@@ -12,7 +12,7 @@ export default function Header({ setPage }) {
 
   return (
     <header className="header-container">
-      <div className="logo" onClick={() => handleNavClick('home')}>
+      <div className="logo" onClick={() => handleNavClick('drivers')}>
         <img src={saipos} alt="Logotipo da Empresa" style={{ width: '150px' }}/>
       </div>
       
