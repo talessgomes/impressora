@@ -16,12 +16,13 @@ export default function Header({ setPage }) {
         <img src={saipos} alt="Logotipo da Empresa" style={{ width: '150px' }}/>
       </div>
       
-      {/* Botão Hambúrguer para Celular */}
+      {/* Botão Hambúrguer para Celular 
       <button className="hamburger" onClick={() => setIsOpen(!isOpen)}>
         {isOpen ? '✕' : '☰'}
       </button>
-
+*/}
       {/* Links de Navegação */}
+      {/*
       <nav className={`nav-links ${isOpen ? 'open' : ''}`}>
         <ButtonHeader onClick={() => handleNavClick('home')}>Início</ButtonHeader>
         <ButtonHeader onClick={() => handleNavClick('drivers')}>Drivers</ButtonHeader>
@@ -29,6 +30,7 @@ export default function Header({ setPage }) {
         <ButtonHeader onClick={() => handleNavClick('browser')}>Navegador</ButtonHeader>
         <ButtonHeader onClick={() => handleNavClick('utilities')}>Utilitários</ButtonHeader>
       </nav>
+      */}
     </header>
   );
 }

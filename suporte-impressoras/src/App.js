@@ -9,7 +9,7 @@ import Drivers from './pages/Drivers/Drivers';
 import './App.css';
 
 function App() {
-  const [page, setPage] = useState('home');
+  const [page, setPage] = useState('drivers');
 
   const renderPage = () => {
     switch(page) {
